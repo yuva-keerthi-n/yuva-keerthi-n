@@ -1,33 +1,22 @@
-## Hi there, I'm Yuva Keerthii 👋
+<div align="left">
 
-I'm a 2nd year B.Tech student. I build things that have a reason to exist — sometimes that reason is "I wanted to understand this dataset," sometimes it's "I wanted to see if this idea could look good on screen." Not locked into one lane yet, and not pretending to be.
+```text
+  ██████╗ ███████╗    // TELEMETRY & SYSTEMS PIT-WALL
+ ██╔════╝ ╚════██║    // DRIVER: YUVA KEERTHI
+ ██████╗      ██╔╝    // SECTOR: BACKEND · DATA · LOW-LATENCY UI
+ ██╔══██╗    ██╔╝     // STATUS: BOX, BOX — BUILDING FROM SCRATCH
+  ╚════╝     ╚═╝
+```
 
-**Currently:** working through data analysis / ML fundamentals, and picking up frontend/animation work on the side to stay sharp on building UI that doesn't feel generic.
+**CS Undergrad** — engineering high-signal systems, real-time telemetry pipelines, and zero-fluff developer tools.
 
----
+### 🏎️ Active Garage (Pinned Systems)
+* **`67 // AREA 67`** — [`yuva-keerthi-n.github.io/67`](https://github.io) · *67 classified engineering nodes. Click to decrypt.*
+* **`pitwall-telemetry`** — Real-time F1 lap-time delta, tire degradation & sector telemetry analyzer (`Python` · `FastF1` · `SQL`).
+* **`apex-sim`** — Monte Carlo race strategy & undercut/overcut pit-stop simulator (`Java` · `Spring Boot`).
+* **`track-map-webgl`** — Interactive 60fps circuit telemetry & speed-trace visualizer (`TypeScript` · `GSAP` / `Canvas`).
 
-### Projects worth a look
+### 🔧 Telemetry Stack
+`Java` · `Python` · `TypeScript` · `C` · `PostgreSQL` · `Linux` · `GSAP`
 
-**[netflix-customer-churn-analysis](https://github.com/yuva-keerthi-n/netflix-customer-churn-analysis)**
-Predicting churn from subscriber behavior data — the point was learning to go from raw data to a defensible conclusion, not just running a model.
-
-**[api-data-pipeline](https://github.com/yuva-keerthi-n/api-data-pipeline)**
-A pipeline for pulling, cleaning, and structuring data from external APIs — the unglamorous plumbing work that most tutorials skip.
-
-**[groweasy-csv-importer](https://github.com/yuva-keerthi-n/groweasy-csv-importer)**
-A TypeScript tool for importing and validating messy CSVs. Built because manual CSV cleanup is a solved problem that people keep resolving by hand.
-
-**[ocean-depths](https://github.com/yuva-keerthi-n/ocean-depths)**
-A scroll-driven storytelling site with GSAP — pure creative/technical exercise in cinematic transitions and scroll-based animation.
-
----
-
-### Stack
-Python (pandas, data analysis) · TypeScript/JavaScript · HTML/CSS, GSAP · SQL, Power BI · Jupyter
-
-### Right now
-- 👯 Looking to collaborate on data/analytics projects, or anything creative-web with real motion design
-- 🤔 Looking for help with structuring ML projects the way production teams actually do it
-  
-### Reach me 
-[Email](mailto:yuvakeerthinakarakanti@gmail.com)
+</div>
