@@ -1,22 +1,99 @@
-<div align="left">
+<div align="center">
 
-```text
-  ██████╗ ███████╗    // TELEMETRY & SYSTEMS PIT-WALL
- ██╔════╝ ╚════██║    // DRIVER: YUVA KEERTHI
- ██████╗      ██╔╝    // SECTOR: BACKEND · DATA · LOW-LATENCY UI
- ██╔══██╗    ██╔╝     // STATUS: BOX, BOX — BUILDING FROM SCRATCH
-  ╚════╝     ╚═╝
-```
+<!-- HERO WAVE BANNER -->
+<img src="https://vercel.app" width="100%" />
 
-**CS Undergrad** — engineering high-signal systems, real-time telemetry pipelines, and zero-fluff developer tools.
+<!-- LIVE TYPING TELEMETRY -->
+<a href="https://github.io">
+  <img src="https://demolab.com" alt="Typing SVG" />
+</a>
 
-### 🏎️ Active Garage (Pinned Systems)
-* **`67 // AREA 67`** — [`yuva-keerthi-n.github.io/67`](https://github.io) · *67 classified engineering nodes. Click to decrypt.*
-* **`pitwall-telemetry`** — Real-time F1 lap-time delta, tire degradation & sector telemetry analyzer (`Python` · `FastF1` · `SQL`).
-* **`apex-sim`** — Monte Carlo race strategy & undercut/overcut pit-stop simulator (`Java` · `Spring Boot`).
-* **`track-map-webgl`** — Interactive 60fps circuit telemetry & speed-trace visualizer (`TypeScript` · `GSAP` / `Canvas`).
+<br/>
 
-### 🔧 Telemetry Stack
-`Java` · `Python` · `TypeScript` · `C` · `PostgreSQL` · `Linux` · `GSAP`
+<!-- ACTION & VIEW BADGES -->
+<p>
+  <a href="https://github.io">
+    <img src="https://shields.io" />
+  </a>
+  <img src="https://shields.io" />
+  <img src="https://komarev.com" />
+</p>
 
+</div>
+
+---
+
+### 🏎️ Active Garage // Featured Systems
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ <a href="https://github.io">67 // AREA 67</a></h3>
+      <p><b>Gatekept 67-Node Engineering Vault</b><br/>
+      Zero-fluff SDE archive with encrypted codenames, click-to-decrypt reveals, instant fuzzy search (<code>/</code>), and mastery tracking.</p>
+      <img src="https://shields.io" />
+      <img src="https://shields.io" />
+      <img src="https://shields.io" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌊 <a href="https://github.com">ocean-depths</a></h3>
+      <p><b>Scroll-Driven Motion Physics Engine</b><br/>
+      60fps interactive storytelling experience engineered with timeline-choreographed depth transitions.</p>
+      <img src="https://shields.io" />
+      <img src="https://shields.io" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📊 <a href="https://github.com">groweasy-csv-importer</a></h3>
+      <p><b>Type-Safe Ingestion & Validation Engine</b><br/>
+      Eliminates manual data cleanup via strict schema parsing and automated tabular sanitization.</p>
+      <img src="https://shields.io" />
+      <img src="https://shields.io" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔌 <a href="https://github.com">api-data-pipeline</a></h3>
+      <p><b>Automated ETL Telemetry Stream</b><br/>
+      Extracts, normalizes, and structures noisy external API payloads into query-ready storage.</p>
+      <img src="https://shields.io" />
+      <img src="https://shields.io" />
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🔧 Pit-Wall Stack
+
+<div align="center">
+
+![Java](https://shields.io)
+![Spring Boot](https://shields.io)
+![Python](https://shields.io)
+![TypeScript](https://shields.io)
+![PostgreSQL](https://shields.io)
+![Linux](https://shields.io)
+![GSAP](https://shields.io)
+![Git](https://shields.io)
+
+</div>
+
+---
+
+### 📡 Live Telemetry Readout
+
+<div align="center">
+  <img height="165" src="https://vercel.app" />
+  <img height="165" src="https://herokuapp.com" />
+</div>
+
+<br/>
+
+<!-- ANIMATED CONTRIBUTION GRAPH SNAKE -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com" />
+    <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com" />
+    <img alt="github-snake" src="https://githubusercontent.com" width="100%" />
+  </picture>
 </div>
